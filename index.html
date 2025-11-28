@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador de Ley de Ohm y Potencia</title>
+    <link rel="stylesheet" href="styles.css"> 
+</head>
+<body>
+    
+    <div class="container">
+        
+        <h1>Simulador de Ley de Ohm y Potencia</h1>
+        
+        <div class="input-section">
+            <h2>Entrada de Datos (Ingresa dos valores)</h2>
+            
+            <label for="voltage">Voltaje (V) [Voltios]:</label>
+            <input type="number" id="voltage" placeholder="Ej: 12">
+            
+            <label for="current">Intensidad (I) [Amperios]:</label>
+            <input type="number" id="current" placeholder="Ej: 2">
+            
+            <label for="resistance">Resistencia (R) [Ohmios]:</label>
+            <input type="number" id="resistance" placeholder="Ej: 6">
+        </div>
+        
+        <div class="button-group">
+            <button onclick="calculate()">Calcular Resultados</button>
+            <button onclick="clearAll()" class="clear-button">Limpiar Campos</button>
+        </div>
+        
+        <div class="results-section">
+        
+        <div class="results-section">
+            <h2>Resultados</h2>
+            <p id="missing-variable-result">Variable Faltante:</p>
+            <p id="power-result">Potencia Disipada (P):</p>
+            
+            <small>Recuerda solo ingresar dos valores para el cálculo, mi querido amigo.</small>
+        </div>
+        
+    </div>
+
+    <div class="team-box">
+        
+        <div class="team-image-container">
+            <img src="images/gato.jpg" alt="Foto del Equipo" class="team-photo"> 
+        </div>
+
+        <div class="team-text-container">
+            <p class="team-title">Proyecto grupal realizado por:</p>
+            <ul>
+                <li>Vargas Salazar Belén Raquel</li>
+                <li>Villacres Nuñez Zenon Isaac</li>
+                <li>Viteri Perez Justin Manuel</li>
+                <li>Muso Suarez William Andres</li>
+            </ul>
+        </div>
+        
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

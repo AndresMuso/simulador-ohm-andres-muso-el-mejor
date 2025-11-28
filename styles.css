@@ -1,0 +1,247 @@
+/* -------------------------------------- */
+/* ESTILOS GLOBALES / DE ELEMENTO */
+/* -------------------------------------- */
+
+body {
+    background-color: lightblue; 
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+h1 {
+    color: navy; 
+    font-size: 40px; 
+}
+
+/* Selector de Elemento para h2 */
+h2 {
+    color: #007bff; /* Un bonito color azul */
+    margin-top: 30px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #007bff; /* Una línea azul debajo */
+    padding-bottom: 5px;
+    display: inline-block; /* Ajusta la línea al ancho del texto */
+}
+
+/* -------------------------------------- */
+/* ESTILOS DEL SIMULADOR PRINCIPAL */
+/* -------------------------------------- */
+
+/* Selector de Clase para el Contenedor Principal */
+.container {
+    width: 90%; /* CAMBIO: Ahora toma el 90% del ancho de la pantalla */
+    max-width: 700px; /* NUEVO: Pero nunca será más ancho que 700px */
+    margin: 30px auto; 
+    padding: 40px;
+    background-color: white; 
+    border-radius: 12px; 
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2); 
+    text-align: center; 
+}
+
+/* Selector de Clase para la Sección de Entrada */
+.input-section {
+    display: flex;
+    justify-content: space-around; 
+    align-items: center;
+    margin-bottom: 30px; 
+    padding: 15px; 
+    border: 1px solid #ddd; 
+    border-radius: 8px;
+    background-color: #fff;
+    flex-wrap: wrap; 
+}
+
+/* Selector de Elemento para todas las etiquetas */
+label {
+    display: block; /* La etiqueta va en una línea */
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 5px; 
+    margin-top: 15px; /* Espacio extra arriba */
+}
+
+/* Selector de Atributo para los campos numéricos */
+input[type="number"] {
+    display: block; /* El campo va en una línea */
+    margin: 0 auto 15px auto; 
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 100px; 
+    text-align: center;
+    font-size: 16px;
+    transition: border-color 0.3s; 
+}
+
+input[type="number"]:focus {
+    border-color: #007bff; 
+    outline: none; 
+}
+
+/* Selector de Elemento para el botón */
+button {
+    background-color: #28a745; 
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer; 
+    font-size: 18px;
+    transition: background-color 0.3s, transform 0.1s; 
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+button:hover {
+    background-color: #218838; 
+}
+
+button:active {
+    transform: scale(0.98); 
+}
+
+/* Selector de Clase para la sección de resultados */
+.results-section {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #e9f7ff; 
+    border-radius: 8px;
+    border: 1px solid #b3e0ff;
+}
+
+/* Selectores de ID para los párrafos de resultados */
+#missing-variable-result, 
+#power-result {
+    font-size: 1.1em;
+    font-weight: bold;
+    color: #333;
+    margin: 8px 0;
+}
+
+
+/* -------------------------------------- */
+/* ESTILOS PARA LA CAJA DE INTEGRANTES (Gato a la Derecha) */
+/* -------------------------------------- */
+
+/* Selector de Clase para el Contenedor del Equipo */
+.team-box {
+    display: flex; 
+    align-items: center; 
+    
+    flex-direction: row-reverse; 
+    
+    /* Diseño general del cuadrado */
+    width: 90%; /* CAMBIO: Ahora toma el 90% del ancho de la pantalla */
+    max-width: 650px; /* NUEVO: Pero nunca será más ancho que 650px */
+    margin: 50px auto 20px auto; 
+    padding: 20px;
+    border: 1px solid #ccc; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); 
+    background-color: #f9f9f9; 
+    text-align: left; 
+}
+
+/* Contenedor de la Imagen (Ahora a la derecha) */
+.team-image-container {
+    flex-basis: 35%; 
+    padding-left: 15px; /* Espacio a la izquierda del gato, separándolo del texto */
+    text-align: center;
+}
+
+/* Contenedor del Texto (Ahora a la izquierda) */
+.team-text-container {
+    flex-basis: 65%; 
+}
+
+
+/* Estilo para la imagen (ajustando tamaño) */
+.team-photo {
+    width: 100%; 
+    height: auto; 
+    border-radius: 5px; 
+    object-fit: cover; 
+    max-height: 200px; 
+}
+
+
+/* Estilos de texto de la caja */
+.team-title {
+    font-weight: bold; 
+    margin-top: 0;
+    margin-bottom: 10px; 
+    color: #333; 
+}
+
+.team-text-container ul {
+    list-style-type: none; 
+    padding: 0;
+    margin: 0;
+}
+
+.team-text-container li {
+    margin-bottom: 5px; 
+    font-size: 0.9em; 
+}
+
+/* -------------------------------------- */
+/* MEDIA QUERIES (ESTILOS PARA MÓVILES)   */
+/* -------------------------------------- */
+
+/* Esta regla se aplica solo cuando el ancho de la pantalla es de 600px o menos */
+@media (max-width: 600px) {
+    
+    /* 1. Hacemos que la caja de equipo apile sus elementos verticalmente */
+    .team-box {
+        /* Deshace row-reverse y vuelve a la dirección vertical por defecto */
+        flex-direction: column; 
+        width: 95%; /* Ocupa casi todo el ancho disponible en el móvil */
+    }
+
+    /* 2. Hacemos que la columna de imagen y texto ocupen todo el ancho disponible */
+    .team-image-container,
+    .team-text-container {
+        flex-basis: 100%; /* Ocupa el 100% del ancho del team-box */
+        padding-left: 0;
+        padding-right: 0;
+        text-align: center; /* Centramos todo el contenido en el móvil */
+    }
+
+    /* 3. Ajustamos la separación del contenido */
+    .team-text-container {
+        margin-top: 15px; /* Separa el texto de la imagen */
+    }
+    
+    /* 4. Hacemos la imagen un poco más pequeña */
+    .team-photo {
+        max-height: 150px; 
+    }
+    
+    /* 5. Ajustamos el título del simulador para móvil */
+    h1 {
+        font-size: 30px; 
+    }
+}
+
+
+/* -------------------------------------- */
+/* ESTILOS PARA GRUPO DE BOTONES */
+/* -------------------------------------- */
+
+.button-group {
+    display: flex; /* Alinea los botones uno al lado del otro */
+    justify-content: center; /* Centra el grupo de botones */
+    gap: 20px; /* Espacio entre los dos botones */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* Estilo específico para el botón de Limpiar */
+.clear-button {
+    background-color: #dc3545; /* Fondo Rojo para indicar "borrar" */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.clear-button:hover {
+    background-color: #c82333; /* Rojo más oscuro al pasar el ratón */
+}
